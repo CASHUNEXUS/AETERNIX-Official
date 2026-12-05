@@ -1,0 +1,1 @@
+Required image files for this design are included in the full deployment ZIP: hero-cosmos.webp and official-contract.webp. Upload them into this assets folder on the host. Do not upload secrets or server configuration files to this public repository.
